@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Buzz
+Comment=Buzz desktop app
+Exec=/home/cpow/.local/bin/buzz-desktop %U
+Icon=buzz-desktop
+Terminal=false
+Categories=Network;Chat;InstantMessaging;
+StartupWMClass=buzz-desktop
+MimeType=x-scheme-handler/buzz;

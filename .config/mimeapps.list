@@ -1,0 +1,24 @@
+[Default Applications]
+x-scheme-handler/http=userapp-Zen-ZIWDY3.desktop
+x-scheme-handler/https=userapp-Zen-ZIWDY3.desktop
+x-scheme-handler/chrome=userapp-Zen-ZIWDY3.desktop
+text/html=userapp-Zen-ZIWDY3.desktop
+application/x-extension-htm=userapp-Zen-ZIWDY3.desktop
+application/x-extension-html=userapp-Zen-ZIWDY3.desktop
+application/x-extension-shtml=userapp-Zen-ZIWDY3.desktop
+application/xhtml+xml=userapp-Zen-ZIWDY3.desktop
+application/x-extension-xhtml=userapp-Zen-ZIWDY3.desktop
+application/x-extension-xht=userapp-Zen-ZIWDY3.desktop
+x-scheme-handler/buzz=buzz.desktop
+
+[Added Associations]
+x-scheme-handler/http=userapp-Zen-ZIWDY3.desktop;
+x-scheme-handler/https=userapp-Zen-ZIWDY3.desktop;
+x-scheme-handler/chrome=userapp-Zen-ZIWDY3.desktop;
+text/html=userapp-Zen-ZIWDY3.desktop;
+application/x-extension-htm=userapp-Zen-ZIWDY3.desktop;
+application/x-extension-html=userapp-Zen-ZIWDY3.desktop;
+application/x-extension-shtml=userapp-Zen-ZIWDY3.desktop;
+application/xhtml+xml=userapp-Zen-ZIWDY3.desktop;
+application/x-extension-xhtml=userapp-Zen-ZIWDY3.desktop;
+application/x-extension-xht=userapp-Zen-ZIWDY3.desktop;

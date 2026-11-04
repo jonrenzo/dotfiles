@@ -1,0 +1,7 @@
+/* Load the adi1090x Type 6 / Style 7 theme */
+@theme "~/.config/rofi/launchers/type-6/style-7.rasi"
+
+configuration {
+    show-icons: true;
+    terminal: "ghostty";
+}

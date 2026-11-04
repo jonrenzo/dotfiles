@@ -1,0 +1,31 @@
+# Secrets, private application data, and runtime state.
+# These are intentionally NOT part of this public dotfiles repo.
+.config/gh/hosts.yml
+.config/opencode/service.json
+.config/pulse/
+.config/dconf/
+.config/Signal/
+.config/zen/
+.config/obsidian/
+.config/spotify/
+.config/xyz.block.buzz.app/
+.config/flutter/
+.config/gtk-3.0/
+.config/nautilus/
+.config/noctalia/
+.config/qtvirtualkeyboard/
+.config/yay/
+.gemini/
+.mesh-llm/
+.ssh/
+.npmrc
+.zsh_history
+.bash_history
+.wget-hsts
+
+# Editor/OS noise and local backups
+*.bak
+*.bak-*
+*.before-*
+.DS_Store
+Thumbs.db

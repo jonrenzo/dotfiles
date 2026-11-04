@@ -1,0 +1,8 @@
+# Launch the system zsh instead of the default bash.
+command = /usr/bin/zsh
+
+# Use the installed Nerd Font so terminal/prompt icons render correctly.
+font-family = JetBrainsMono Nerd Font
+theme = monokai-vivid
+window-padding-y = 6
+window-decoration = false
