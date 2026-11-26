@@ -6,3 +6,14 @@ font-family = JetBrainsMono Nerd Font
 theme = monokai-vivid
 window-padding-y = 6
 window-decoration = false
+
+# --- Splits ---
+# Defaults still work: ctrl+shift+o (right), ctrl+shift+e (down)
+keybind = ctrl+shift+d=new_split:right
+keybind = ctrl+shift+s=new_split:down
+keybind = ctrl+shift+x=close_surface
+# Move between splits (vim-style)
+keybind = alt+h=goto_split:left
+keybind = alt+j=goto_split:down
+keybind = alt+k=goto_split:up
+keybind = alt+l=goto_split:right

@@ -26,3 +26,8 @@ zstyle ':completion:*' menu select
 
 # Added by Antigravity CLI installer
 export PATH="/home/cpow/.local/bin:$PATH"
+export YDOTOOL_SOCKET="/run/user/1000/.ydotool_socket"
+
+source /usr/share/nvm/init-nvm.sh
+
+setopt correct_all
